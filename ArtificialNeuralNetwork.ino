@@ -68,7 +68,7 @@ void toTerminal();
 
 void setup() {
   Serial.begin(115200);
-  randomSeed(analogRead(3));
+  randomSeed(esp_random()); // Seed the Arduino pseudo-random generator with true hardware entropy
   
   // Initialize randomized indexing array
   for (int p = 0; p < PatternCount; p++) {    
